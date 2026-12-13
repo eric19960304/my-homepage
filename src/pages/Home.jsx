@@ -27,6 +27,123 @@ const Home = () => {
             <h1 className="w3-text-teal">My Projects</h1>
             <br />
 
+            {/* Timing Market */}
+            <h3>
+              <a
+                href="https://timing-market.ericlauchiho.me/"
+                target="_blank"
+              >
+                <i>Timing Market</i>
+              </a>
+            </h3>
+            <ul>
+              <li>2026 Dec</li>
+              <li>
+                A lightweight, full-stack technical analysis dashboard
+                self-hosted on a Raspberry Pi that deterministically analyzes
+                stocks, ETFs, and crypto across 3 timeframes (1-minute, 1-hour,
+                and 1-day bars) using 10 technical indicators (RSI, MACD, EMA,
+                SMA, Bollinger Bands, Stochastic, ADX/DI, CCI, VWAP, and OBV) —
+                producing explainable BUY / UNCLEAR / SELL signals with zero LLM
+                usage.
+              </li>
+              <li>
+                FastAPI + Python + NumPy + SQLite + Vanilla JS / HTML5 Canvas
+              </li>
+              <li>
+                Hosted at{" "}
+                <a
+                  href="https://timing-market.ericlauchiho.me/"
+                  target="_blank"
+                  style={{ color: "rgb(200, 50, 50)" }}
+                >
+                  https://timing-market.ericlauchiho.me/
+                </a>
+                .
+              </li>
+            </ul>
+
+            <a href="images/timing-market/1.png" target="_blank">
+              <img
+                className="showcase"
+                src="images/timing-market/1.png"
+                width="38%"
+              />
+            </a>
+
+            <a
+              href="images/timing-market/2.png"
+              target="_blank"
+              style={{ marginLeft: 4 }}
+            >
+              <img
+                className="showcase"
+                src="images/timing-market/2.png"
+                width="52%"
+              />
+            </a>
+            <br />
+            <br />
+            <hr />
+
+            {/* Choco GRE */}
+            <h3>
+              <a
+                href="https://github.com/eric19960304/choco-gre"
+                target="_blank"
+              >
+                <i>Choco GRE</i>
+              </a>
+            </h3>
+            <ul>
+              <li>2026 Jul - 2026 Aug</li>
+              <li>
+                A mobile-first, browser-based GRE preparation web app featuring
+                1,000 study-priority-ranked GRE vocabulary words (with synonyms,
+                word-part memory hints, pronunciation, and spaced-repetition
+                reviews) alongside 300 original Verbal Reasoning practice
+                questions.
+              </li>
+              <li>
+                React + TypeScript + Vite + Tailwind CSS + Firebase Auth &amp;
+                Cloud Firestore
+              </li>
+              <li>
+                Hosted at{" "}
+                <a
+                  href="https://eric19960304.github.io/choco-gre/"
+                  target="_blank"
+                  style={{ color: "rgb(200, 50, 50)" }}
+                >
+                  https://eric19960304.github.io/choco-gre/
+                </a>
+                .
+              </li>
+            </ul>
+
+            <a href="images/choco-gre/1.png" target="_blank">
+              <img
+                className="showcase"
+                src="images/choco-gre/1.png"
+                width="45%"
+              />
+            </a>
+
+            <a
+              href="images/choco-gre/2.png"
+              target="_blank"
+              style={{ marginLeft: 4 }}
+            >
+              <img
+                className="showcase"
+                src="images/choco-gre/2.png"
+                width="43%"
+              />
+            </a>
+            <br />
+            <br />
+            <hr />
+
             {/* CrossGPT */}
             <h3>
               <a
@@ -37,9 +154,9 @@ const Home = () => {
               </a>
             </h3>
             <ul>
-              <li>2024 Aug ~ current</li>
+              <li>2024 Aug - 2026</li>
               <li>A unified AI chat platform that aggregates OpenAI, Gemini, Claude, and Grok into a single workspace — allowing you to manage conversations and budgets in one place with pay-as-you-go pricing while eliminating the need for multiple monthly subscriptions.</li>
-              <li>Vibe coded with Claude Code and hosted at <a href="https://chat.ericlauchiho.me" target="_blank" style={{color: "rgb(200, 50, 50)"}}>https://chat.ericlauchiho.me</a>.</li>
+              <li>Vibe coded with Claude Code; previously hosted at <s>https://chat.ericlauchiho.me</s> (taken down to save hosting costs).</li>
               <li>
                 Built on top of an <a href="https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web">open source project</a>.
               </li>
